@@ -1,0 +1,107 @@
+{
+  "selection_schema_version": "1.0",
+  "selection_id": "loop-03-controlled-selection-3153585-220695",
+  "selected_at": "2026-07-17T22:08:05+09:00",
+  "product_id": "3153585",
+  "option_id": "220695",
+  "participant_ids": [
+    "adult-1",
+    "adult-2"
+  ],
+  "quantity": 2,
+  "review_input": {
+    "schema_version": "1.1",
+    "review_id": "loop-03-controlled-live-source-review",
+    "recorded_at": "2026-07-17T22:08:05+09:00",
+    "fixture_notice": "현재 MyRealTrip MCP raw response와 통제 여행자 조건을 연결하는 구현 검증 fixture다. 실제 사용자·판매자 답변·구매 결과 증거가 아니다.",
+    "personal_conditions": [
+      {
+        "personal_condition_id": "personal-exact-hotel-pickup",
+        "statement": "성인 2명은 세부시티의 실제 숙소에서 픽업이 필요하다.",
+        "provenance": {
+          "kind": "controlled_implementation_fixture",
+          "source_ref": "loop-03-controlled-selection",
+          "excerpt": "세부시티 숙소에서 성인 2명을 픽업할 수 있어야 한다."
+        }
+      }
+    ],
+    "desired_experiences": [
+      {
+        "desired_experience_id": "desired-certified-guide",
+        "statement": "정부 인증 현지인 가이드 동행이 포함된 상품을 원한다.",
+        "non_negotiable_reason": "가이드 동행이 명시되지 않은 상품이면 다른 후보를 검토한다.",
+        "provenance": {
+          "kind": "controlled_implementation_fixture",
+          "source_ref": "loop-03-controlled-selection",
+          "excerpt": "정부 인증 현지인 가이드 동행이 포함된 상품을 원한다."
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "condition_id": "condition-certified-guide",
+        "statement": "정부 인증 현지인 가이드 동행이 포함된 상품을 원한다.",
+        "origin": {
+          "kind": "desired_experience",
+          "source_id": "desired-certified-guide",
+          "direct_requirement": {
+            "statement": "정부 인증 현지인 가이드 동행이 포함된 상품을 원한다.",
+            "provenance": {
+              "kind": "controlled_implementation_fixture",
+              "source_ref": "loop-03-controlled-selection",
+              "excerpt": "정부 인증 현지인 가이드 동행이 포함된 상품을 원한다."
+            }
+          }
+        },
+        "authority": "product_snapshot",
+        "evidence": [
+          {
+            "source_kind": "myrealtrip_mcp_detail",
+            "reference": "getTnaDetail(3153585) 포함 사항",
+            "statement": "현재 상세 응답의 포함 사항에 정부 인증 현지인 가이드 동행이 명시돼 있다."
+          }
+        ],
+        "purchase_critical": true,
+        "initial_status": "satisfied",
+        "current_status": "satisfied"
+      },
+      {
+        "condition_id": "condition-exact-hotel-pickup",
+        "statement": "선택한 option에서 성인 2명의 실제 세부시티 숙소 픽업이 가능하다.",
+        "origin": {
+          "kind": "personal_condition",
+          "source_id": "personal-exact-hotel-pickup"
+        },
+        "authority": "seller",
+        "missing_evidence": {
+          "reason": "현재 상세 응답은 호텔 로비 픽업을 말하지만 실제 숙소명·주소가 픽업 범위에 드는지 닫지 않는다.",
+          "needed_from": "seller"
+        },
+        "purchase_critical": true,
+        "initial_status": "needs_seller",
+        "current_status": "needs_seller"
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "question-exact-hotel-pickup",
+        "condition_id": "condition-exact-hotel-pickup",
+        "text": "2026-08-01에 성인 2명이 이 option을 이용할 때, 제가 알려 드릴 세부시티 숙소에서 추가 요금 없이 픽업할 수 있나요?",
+        "conditional_branches": {
+          "satisfied": {
+            "condition_status": "satisfied",
+            "decision": "reevaluate"
+          },
+          "unsatisfied": {
+            "condition_status": "unsatisfied",
+            "decision": "consider_another_product"
+          },
+          "unresolved": {
+            "condition_status": "needs_seller",
+            "decision": "hold"
+          }
+        }
+      }
+    ]
+  }
+}

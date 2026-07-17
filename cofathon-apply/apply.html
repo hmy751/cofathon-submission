@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>지원하기 — 코파톤 Cofathon | 크래프톤 × 올리브영 AI Native 해커톤</title>
+<meta name="description" content="크래프톤 × 올리브영 AI Native 해커톤 '코파톤(Cofathon)' 참가 신청. 해커톤 참가 또는 밋업 참가를 선택해 지원하세요. 모집 7.8–7.17.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://cofathon.getcofa.com/apply.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cofathon.getcofa.com/apply.html">
+<meta property="og:title" content="지원하기 — 코파톤 Cofathon (크래프톤 × 올리브영 해커톤)">
+<meta property="og:description" content="해커톤 참가 또는 밋업 참가를 선택해 지원하세요. 모집 7.8–7.17, 행사 7.30 펍지성수.">
+<meta property="og:image" content="https://cofathon.getcofa.com/cofathon-assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Native Battlegrounds — KRAFTON X OLIVE YOUNG, 7.30 PUBG SEONGSU">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cofathon.getcofa.com/cofathon-assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{
+    --ink:#0B0B0C;
+    --ink-soft:#161618;
+    --paper:#F1F0EC;
+    --paper-pure:#FBFAF7;
+    --line:#26262A;
+    --line-light:#D8D6CF;
+    --muted:#6E6E68;
+    --muted-dk:#8A8A85;
+    --accent:#F9423A;
+    --maxw:1240px;
+    --formw:760px;
+    --pad:clamp(20px,5vw,72px);
+    --kr:"Pretendard",-apple-system,sans-serif;
+    --en:"Archivo",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--kr);
+    background:var(--ink);
+    color:var(--paper);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+    overflow-x:hidden;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    min-height:100svh;
+    display:flex;flex-direction:column;
+  }
+  ::selection{background:var(--accent);color:#fff}
+  .en{font-family:var(--en);font-style:normal}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad);width:100%}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px var(--pad);
+    background:rgba(11,11,12,.88);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .brand{font-family:var(--en);font-weight:900;font-size:19px;letter-spacing:.02em;color:#fff;text-decoration:none}
+  .brand span{color:var(--accent)}
+  .back-link{
+    font-family:var(--en);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:rgba(255,255,255,.72);text-decoration:none;transition:color .2s;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .back-link:hover{color:#fff}
+  .back-link .arr{transition:transform .2s}
+  .back-link:hover .arr{transform:translateX(-3px)}
+
+  /* ---------- page shell ---------- */
+  main{flex:1;padding-top:clamp(110px,14vw,150px);padding-bottom:clamp(80px,10vw,140px);position:relative}
+  .bg-grid{
+    position:fixed;inset:0;z-index:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:clamp(60px,8vw,110px) clamp(60px,8vw,110px);
+    mask-image:radial-gradient(circle at 78% 8%,#000,transparent 62%);
+  }
+  .bg-glow{
+    position:fixed;z-index:0;width:56vw;height:56vw;right:-14vw;top:-16vw;
+    background:radial-gradient(circle,rgba(249,66,58,.14),transparent 62%);
+    filter:blur(24px);pointer-events:none;mix-blend-mode:screen;
+  }
+  main .wrap{position:relative;z-index:2}
+
+  /* ---------- steps indicator ---------- */
+  .steps{
+    display:flex;align-items:center;gap:14px;margin-bottom:clamp(30px,4vw,48px);
+    font-family:var(--en);font-weight:700;font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted-dk);flex-wrap:wrap;
+  }
+  .steps .st{display:flex;align-items:center;gap:10px;transition:color .3s}
+  .steps .st .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:22px;height:22px;border:1px solid var(--line);border-radius:50%;
+    font-size:10px;letter-spacing:0;transition:all .3s;
+  }
+  .steps .st.on{color:var(--paper)}
+  .steps .st.on .n{background:var(--accent);border-color:var(--accent);color:#fff}
+  .steps .st.done{color:var(--muted-dk)}
+  .steps .st.done .n{border-color:var(--accent);color:var(--accent)}
+  .steps .sep{width:26px;height:1px;background:var(--line)}
+
+  /* ---------- panels (step transitions) ---------- */
+  .panel{display:none}
+  .panel.on{display:block;animation:fadeUp .55s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+  .page-kicker{
+    font-family:var(--en);font-weight:700;font-size:clamp(11px,1vw,13px);
+    letter-spacing:.34em;text-transform:uppercase;color:var(--muted-dk);margin-bottom:18px;
+  }
+  .page-kicker .dot{color:var(--accent)}
+  h1.page-title{
+    font-weight:800;font-size:clamp(30px,5.4vw,68px);line-height:1.02;letter-spacing:-.028em;
+    max-width:20ch;
+  }
+  h1.page-title .accent{color:var(--accent)}
+  .page-sub{margin-top:18px;font-size:clamp(14px,1.5vw,18px);color:#bdbcb6;max-width:56ch}
+
+  /* ---------- choose cards ---------- */
+  .choose{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+  .choice{
+    position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;
+    gap:clamp(18px,3vw,44px);width:100%;text-align:left;
+    padding:clamp(28px,4vw,52px) clamp(4px,1vw,12px);
+    background:none;border:none;border-bottom:1px solid var(--line);
+    color:var(--paper);cursor:pointer;font-family:var(--kr);
+    transition:background .3s;
+  }
+  .choice::before{
+    content:"";position:absolute;left:0;right:0;top:0;bottom:-1px;z-index:0;
+    background:var(--ink-soft);transform:scaleY(0);transform-origin:bottom;
+    transition:transform .35s cubic-bezier(.2,.7,.2,1);
+  }
+  .choice:hover::before{transform:scaleY(1)}
+  .choice>*{position:relative;z-index:1}
+  .choice .cno{
+    font-family:var(--en);font-weight:800;font-size:clamp(22px,2.6vw,38px);
+    color:var(--accent);letter-spacing:-.02em;align-self:start;line-height:1.1;
+  }
+  .choice .cbody h2{
+    font-weight:800;font-size:clamp(24px,3.4vw,46px);letter-spacing:-.024em;line-height:1.05;
+  }
+  .choice .cbody h2 .en-tag{
+    font-family:var(--en);font-weight:800;font-size:clamp(11px,1.1vw,13px);letter-spacing:.2em;
+    text-transform:uppercase;color:var(--muted-dk);display:block;margin-bottom:10px;
+  }
+  .choice .cbody p{margin-top:12px;color:#bdbcb6;font-size:clamp(13.5px,1.4vw,16px);max-width:52ch}
+  .choice .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .choice .meta span{
+    font-family:var(--en);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted-dk);
+  }
+  .choice .meta span b{color:var(--accent);font-weight:700}
+  .choice .go{
+    font-family:var(--en);font-weight:800;font-size:clamp(20px,2.4vw,32px);color:var(--muted);
+    transition:color .25s,transform .25s;align-self:center;
+  }
+  .choice:hover .go{color:var(--accent);transform:translateX(6px)}
+  .choose-contact{
+    margin-top:20px;color:var(--muted-dk);font-size:13px;text-align:right;
+  }
+  .choose-contact a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--muted);transition:color .2s,border-color .2s}
+  .choose-contact a:hover{color:var(--accent);border-color:var(--accent)}
+
+  /* ---------- form ---------- */
+  .form-shell{max-width:var(--formw)}
+  .form-head{margin-bottom:clamp(34px,4vw,50px)}
+  .form-head .ftype{
+    font-family:var(--en);font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:12px;display:flex;align-items:center;gap:12px;
+  }
+  .form-head .ftype::after{content:"";flex:0 0 40px;height:1px;background:var(--accent)}
+  .form-head h1{font-weight:800;font-size:clamp(26px,4vw,48px);letter-spacing:-.026em;line-height:1.05}
+  .form-head p{margin-top:12px;color:#bdbcb6;font-size:clamp(13.5px,1.4vw,16px);max-width:52ch}
+
+  .notice{
+    margin:clamp(26px,3vw,38px) 0;padding:18px 22px;border-left:2px solid var(--accent);
+    background:var(--ink-soft);font-size:clamp(13px,1.35vw,15px);color:#cfcec8;line-height:1.65;
+  }
+  .notice b{color:var(--paper);font-weight:700}
+  .notice .en{color:var(--accent);font-weight:700}
+
+  form{display:flex;flex-direction:column;gap:clamp(28px,3.4vw,40px)}
+  .field label{
+    display:flex;align-items:baseline;gap:10px;
+    font-family:var(--en);font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted-dk);margin-bottom:10px;
+  }
+  .field label .kr-lbl{font-family:var(--kr);font-weight:700;font-size:15px;letter-spacing:-.01em;color:var(--paper);text-transform:none}
+  .field label .req{color:var(--accent)}
+  .field label .opt{font-family:var(--kr);font-size:11px;letter-spacing:0;text-transform:none;color:var(--muted)}
+  .field input[type=text],.field input[type=email],.field input[type=tel],.field textarea{
+    width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);
+    color:var(--paper);font-family:var(--kr);font-size:clamp(16px,1.7vw,19px);font-weight:500;
+    padding:10px 2px 14px;border-radius:0;outline:none;transition:border-color .25s;
+    -webkit-appearance:none;appearance:none;
+  }
+  .field textarea{resize:vertical;min-height:96px;line-height:1.6;font-size:clamp(14.5px,1.5vw,16.5px)}
+  .field input:focus,.field textarea:focus{border-bottom-color:var(--accent)}
+  .field input::placeholder,.field textarea::placeholder{color:#4A4A46}
+  .field .hint{margin-top:8px;font-size:12.5px;color:var(--muted)}
+  .field.error input,.field.error textarea{border-bottom-color:var(--accent)}
+  .field .err-msg{display:none;margin-top:8px;font-size:12.5px;color:var(--accent);font-weight:600}
+  .field.error .err-msg{display:block}
+
+  /* pills (radio) */
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pills input{position:absolute;opacity:0;pointer-events:none}
+  .pills .pill{
+    display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+    border:1px solid var(--line);padding:11px 20px;border-radius:2px;
+    font-weight:600;font-size:clamp(13.5px,1.4vw,15.5px);color:#bdbcb6;
+    transition:all .22s;user-select:none;
+  }
+  .pills .pill:hover{border-color:var(--muted);color:var(--paper)}
+  .pills input:checked+.pill{border-color:var(--accent);color:#fff;background:rgba(249,66,58,.1)}
+  .pills input:focus-visible+.pill{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* track cards (hackathon) */
+  .track-select{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;container-type:inline-size}
+  .track-select input{position:absolute;opacity:0;pointer-events:none}
+  .tcard{
+    display:flex;align-items:center;gap:1.8cqw;white-space:nowrap;min-width:0;
+    cursor:pointer;border:1px solid var(--line);padding:4.6cqw 3.4cqw;border-radius:2px;
+    transition:all .22s;user-select:none;position:relative;overflow:hidden;
+  }
+  .tcard:hover{border-color:var(--muted)}
+  .tcard .t-logo{display:block;width:auto;flex:none;filter:brightness(0) invert(1)}
+  .tcard .t-logo.k{height:2cqw}
+  .tcard .t-logo.oy{height:2.05cqw}
+  .tcard .t-role{font-family:var(--en);font-weight:800;font-size:2.8cqw;letter-spacing:-.015em;line-height:1}
+  .tcard .t-sub{font-family:var(--en);font-weight:700;font-size:1.4cqw;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+  .tcard .t-desc{font-size:1.75cqw;color:var(--paper);line-height:1;margin-left:.4cqw}
+  .tcard .t-check{
+    position:absolute;top:2.4cqw;right:2.4cqw;width:2.5cqw;height:2.5cqw;border:1px solid var(--line);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;transition:border-color .22s;
+  }
+  .tcard .t-check::after{content:"";width:1.1cqw;height:1.1cqw;border-radius:50%;background:var(--accent);transform:scale(0);transition:transform .22s}
+  /* narrow container: desc drops to 2nd line, comfortable fixed sizes */
+  @container (max-width:600px){
+    .tcard{flex-wrap:wrap;gap:8px;padding:18px 16px}
+    .tcard .t-logo.k{height:9.5px}
+    .tcard .t-logo.oy{height:10px}
+    .tcard .t-role{font-size:13.5px}
+    .tcard .t-sub{font-size:8px;letter-spacing:0}
+    .tcard .t-desc{flex-basis:100%;font-size:13.5px;line-height:1.45;margin:2px 0 0;white-space:normal}
+    .tcard .t-check{width:16px;height:16px;top:auto;bottom:14px;right:14px}
+    .tcard .t-check::after{width:7px;height:7px}
+  }
+  .track-select input:checked+.tcard{border-color:var(--accent);background:rgba(249,66,58,.06)}
+  .track-select input:checked+.tcard .t-check{border-color:var(--accent)}
+  .track-select input:checked+.tcard .t-check::after{transform:scale(1)}
+  .track-select input:focus-visible+.tcard{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* question block (hackathon pre-questions) */
+  .q-block{border-top:1px solid var(--line);padding-top:clamp(26px,3vw,36px)}
+  .q-block .q-head{
+    font-family:var(--kr);font-weight:800;font-size:15px;letter-spacing:-.01em;
+    color:var(--paper);margin-bottom:6px;
+  }
+  .q-block .q-sub{font-size:13px;color:var(--muted);margin-bottom:26px}
+  .q-block .field+.field{margin-top:26px}
+  .q-num{font-family:var(--en);font-weight:800;color:var(--accent);font-size:12px;letter-spacing:.06em}
+
+  /* consent */
+  .consent{display:flex;gap:12px;align-items:flex-start;font-size:13px;color:#bdbcb6;line-height:1.6}
+  .consent input{margin-top:4px;accent-color:var(--accent);width:16px;height:16px;flex:none;cursor:pointer}
+  .consent b{color:var(--paper)}
+
+  /* actions */
+  .form-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:clamp(26px,3vw,36px)}
+  .btn-submit{
+    font-family:var(--kr);font-weight:800;font-size:17px;color:#fff;background:var(--accent);
+    border:none;cursor:pointer;padding:17px 48px;border-radius:2px;
+    display:inline-flex;align-items:center;gap:10px;transition:transform .2s,background .2s,opacity .2s;
+  }
+  .btn-submit:hover{transform:translateY(-2px);background:#fb5e56}
+  .btn-submit:disabled{opacity:.5;cursor:wait;transform:none}
+  .btn-submit .arrow{font-family:var(--en);transition:transform .2s}
+  .btn-submit:hover .arrow{transform:translateX(4px)}
+  .btn-back{
+    font-family:var(--en);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted-dk);background:none;border:1px solid var(--line);padding:16px 26px;border-radius:2px;
+    cursor:pointer;transition:border-color .2s,color .2s;
+  }
+  .btn-back:hover{border-color:var(--muted);color:var(--paper)}
+
+  /* ---------- done ---------- */
+  .done-shell{max-width:var(--formw);text-align:left}
+  .done-mark{
+    width:64px;height:64px;border-radius:50%;border:2px solid var(--accent);
+    display:flex;align-items:center;justify-content:center;margin-bottom:30px;
+  }
+  .done-mark svg{width:28px;height:28px;stroke:var(--accent)}
+  .done-shell h1{font-weight:800;font-size:clamp(30px,4.6vw,56px);letter-spacing:-.028em;line-height:1.05}
+  .done-shell .done-sub{margin-top:18px;color:#bdbcb6;font-size:clamp(14px,1.5vw,17px);max-width:52ch}
+  .done-facts{margin:36px 0 0;border-top:1px solid var(--line)}
+  .done-facts .df{display:flex;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .done-facts .df .k{font-family:var(--en);font-weight:700;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-dk);flex:0 0 130px;padding-top:3px}
+  .done-facts .df .v{color:var(--paper);font-weight:600}
+  .done-facts .df .v .sub{display:block;font-weight:400;color:var(--muted-dk);font-size:13px;margin-top:2px}
+  .done-actions{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
+
+  /* ---------- footer ---------- */
+  footer{color:var(--muted-dk);padding:28px 0;border-top:1px solid var(--line);position:relative;z-index:2}
+  .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:12px;letter-spacing:.04em}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:880px){
+    .choice{grid-template-columns:1fr;gap:14px}
+    .choice .cno{font-size:20px}
+    .choice .go{display:none}
+    .steps{gap:10px}
+    .steps .sep{width:16px}
+    .done-facts .df{flex-direction:column;gap:4px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="brand">COFA<span>THON</span></a>
+  <a href="/" class="back-link"><span class="arr">←</span> Back to Main</a>
+</header>
+
+<div class="bg-grid"></div>
+<div class="bg-glow"></div>
+
+<main>
+  <div class="wrap">
+
+    <div class="steps" id="steps">
+      <span class="st on" data-step="1"><span class="n">1</span>유형 선택</span>
+      <span class="sep"></span>
+      <span class="st" data-step="2"><span class="n">2</span>정보 입력</span>
+      <span class="sep"></span>
+      <span class="st" data-step="3"><span class="n">3</span>접수 완료</span>
+    </div>
+
+    <!-- STEP 1 : CHOOSE -->
+    <section class="panel on" id="panel-choose">
+      <h1 class="page-title">어느 전장에<br><span class="accent">서시겠습니까?</span></h1>
+
+      <div class="choose">
+        <button class="choice" type="button" data-type="hackathon">
+          <span class="cno">01</span>
+          <span class="cbody">
+            <h2>해커톤 참가</h2>
+            <p>Probe를 무기로 실제 작동하는 결과물을 그 자리에서 출시하고, AI Nativeness 점수로 경쟁합니다.</p>
+            <span class="meta"><span>총 상금 <b>1,000만원</b></span><span>채용 <b>서류 프리패스</b></span></span>
+          </span>
+          <span class="go">→</span>
+        </button>
+        <button class="choice" type="button" data-type="meetup">
+          <span class="cno">02</span>
+          <span class="cbody">
+            <h2>밋업 참가</h2>
+            <p>키노트·라이트닝 토크·패널 토론, 그리고 HR 네트워킹. AI Native 채용의 기준을 논의하는 자리에 함께합니다.</p>
+            <span class="meta"><span>Keynote <b>크래프톤·올리브영·OpenAI 세션</b></span><span>패널 토론</span><span>HR 네트워킹</span></span>
+          </span>
+          <span class="go">→</span>
+        </button>
+      </div>
+      <p class="choose-contact">문의 <a href="mailto:agent.squad@krafton.com">agent.squad@krafton.com</a></p>
+    </section>
+
+    <!-- STEP 2A : HACKATHON FORM -->
+    <section class="panel" id="panel-hackathon">
+      <div class="form-shell">
+        <div class="form-head">
+          <h1>해커톤 참가 신청</h1>
+        </div>
+
+        <form id="form-hackathon" novalidate>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <div class="field">
+            <label><span class="kr-lbl">이름</span><span class="req">*</span></label>
+            <input type="text" name="name" placeholder="홍길동" required>
+            <p class="err-msg">이름을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">이메일</span><span class="req">*</span></label>
+            <input type="email" name="email" placeholder="you@example.com" required>
+            <p class="hint">참가 확정 안내를 받을 이메일입니다.</p>
+            <p class="err-msg">올바른 이메일 주소를 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">연락처</span><span class="req">*</span></label>
+            <input type="tel" name="phone" placeholder="010-0000-0000" required>
+            <p class="err-msg">연락처를 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">소속</span><span class="req">*</span></label>
+            <input type="text" name="affiliation" placeholder="회사·학교 등을 기재해주세요" required>
+            <p class="err-msg">소속을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">링크드인</span><span class="opt">선택</span></label>
+            <input type="text" name="linkedin" placeholder="https://linkedin.com/in/...">
+            <p class="hint">학교 소속인 경우 링크드인은 필요 없으며, 소속란에 학교명만 적어주시면 됩니다.</p>
+          </div>
+
+          <div class="field">
+            <label><span class="kr-lbl">관심 트랙</span><span class="req">*</span></label>
+            <div class="track-select">
+              <input type="radio" name="track" value="krafton-fde" id="tr-k" required>
+              <label class="tcard" for="tr-k">
+                <span class="t-check"></span>
+                <img class="t-logo k" src="cofathon-assets/krafton.png" alt="KRAFTON">
+                <span class="t-role">FDE</span>
+                <span class="t-sub">Forward Deployed Engineer</span>
+                <span class="t-desc">현업의 문제를 정의하고 해결</span>
+              </label>
+              <input type="radio" name="track" value="oliveyoung-ai" id="tr-o">
+              <label class="tcard" for="tr-o">
+                <span class="t-check"></span>
+                <img class="t-logo oy" src="cofathon-assets/oliveyoung.svg" alt="Olive Young">
+                <span class="t-role">AI 엔지니어</span>
+                <span class="t-sub">Senior AI Engineer</span>
+                <span class="t-desc">K-뷰티 커머스 도메인 과제를 해결</span>
+              </label>
+            </div>
+            <p class="hint">트랙 선정은 참가자 선발에 영향을 주지 않습니다.</p>
+            <p class="err-msg">관심 트랙을 선택해 주세요.</p>
+          </div>
+
+          <!-- TODO: 사전 질문은 정석님 확정 질문으로 교체 예정 (아래는 시안용 placeholder) -->
+          <div class="q-block">
+            <div class="q-head">공통 질문</div>
+            <div class="field">
+              <label><span class="q-num">Q1</span><span class="kr-lbl">내가 AI Native 인재라고 생각하는 이유와, 이를 증명할 수 있는 방법을 알려주세요.</span><span class="req">*</span></label>
+              <textarea name="q1" placeholder="만들어본 것, 결과물 링크, 활용 방식 등 무엇이든 좋습니다. 제한없이 자유롭게 기술해주세요." required></textarea>
+              <p class="err-msg">답변을 입력해 주세요.</p>
+            </div>
+          </div>
+
+          <div class="notice">현장 좌석이 한정되어 있어 신청 내용을 검토해 참가자를 확정하며, 행사 일주일 전 <span class="en">7.23 THU</span>까지 최종 확정 안내를 이메일로 드립니다.</div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span><b>개인정보 수집·이용 동의</b> — 입력하신 정보는 Cofathon 참가자 선발 및 행사 안내, 채용 연계 목적에 한해 이용되며 행사 종료 후 파기됩니다. <span class="req" style="color:var(--accent)">*</span></span>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">참가 신청하기 <span class="arrow">→</span></button>
+            <button type="button" class="btn-back" data-back>← 유형 다시 선택</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- STEP 2B : MEETUP FORM -->
+    <section class="panel" id="panel-meetup">
+      <div class="form-shell">
+        <div class="form-head">
+          <h1>밋업 참가 신청</h1>
+          <p>AI Native 채용의 기준을 함께 논의할 분들을 초대합니다.</p>
+        </div>
+
+        <div class="notice">현장 좌석이 한정되어 있어 신청 내용을 검토해 참가자를 확정하며, 행사 일주일 전 <span class="en">7.23 THU</span>까지 최종 확정 안내를 이메일로 드립니다.</div>
+
+        <form id="form-meetup" novalidate>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <div class="field">
+            <label><span class="kr-lbl">이름</span><span class="req">*</span></label>
+            <input type="text" name="name" placeholder="홍길동" required>
+            <p class="err-msg">이름을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">이메일</span><span class="req">*</span></label>
+            <input type="email" name="email" placeholder="you@company.com" required>
+            <p class="hint">참석 확정 안내를 받을 이메일입니다.</p>
+            <p class="err-msg">올바른 이메일 주소를 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">회사 / 소속</span><span class="req">*</span></label>
+            <input type="text" name="company" placeholder="회사명 또는 소속" required>
+            <p class="err-msg">회사 또는 소속을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">링크드인</span><span class="opt">선택</span></label>
+            <input type="text" name="linkedin" placeholder="https://linkedin.com/in/...">
+          </div>
+          <div class="field">
+            <label><span class="kr-lbl">직군</span><span class="req">*</span></label>
+            <div class="pills">
+              <input type="radio" name="role" value="engineering" id="rl-1" required><label class="pill" for="rl-1">개발 · 엔지니어링</label>
+              <input type="radio" name="role" value="hr" id="rl-2"><label class="pill" for="rl-2">HR · 리크루팅</label>
+              <input type="radio" name="role" value="product" id="rl-3"><label class="pill" for="rl-3">기획 · PM</label>
+              <input type="radio" name="role" value="leadership" id="rl-4"><label class="pill" for="rl-4">경영 · 리더십</label>
+              <input type="radio" name="role" value="etc" id="rl-5"><label class="pill" for="rl-5">기타</label>
+            </div>
+            <p class="err-msg">직군을 선택해 주세요.</p>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span><b>개인정보 수집·이용 동의</b> — 입력하신 정보는 Cofathon 참석자 확정 및 행사 안내 목적에 한해 이용되며 행사 종료 후 파기됩니다. <span style="color:var(--accent)">*</span></span>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">참가 신청하기 <span class="arrow">→</span></button>
+            <button type="button" class="btn-back" data-back>← 유형 다시 선택</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- STEP 3 : DONE -->
+    <section class="panel" id="panel-done">
+      <div class="done-shell">
+        <div class="done-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 10 18 20 6"/></svg>
+        </div>
+        <h1>신청이<br>접수되었습니다.</h1>
+        <p class="done-sub" id="done-sub">신청 내용을 검토한 뒤, 행사 일주일 전 <b class="en" style="color:var(--accent)">7.23 THU</b>까지 최종 확정 안내를 이메일로 보내드립니다.</p>
+        <div class="done-facts">
+          <div class="df"><span class="k">Applied For</span><span class="v" id="done-type">—</span></div>
+          <div class="df"><span class="k">Event Day</span><span class="v">2026.07.30 THU<span class="sub">펍지성수</span></span></div>
+          <div class="df"><span class="k">Confirmation</span><span class="v">7.23 THU까지 이메일 개별 안내</span></div>
+        </div>
+        <div class="done-actions">
+          <a href="/" class="btn-back" style="text-decoration:none;display:inline-flex;align-items:center">← Back to Main</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom">
+      <span>AI Native Battlegrounds</span>
+      <span>© 2026 KRAFTON. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const panels={
+    choose:document.getElementById('panel-choose'),
+    hackathon:document.getElementById('panel-hackathon'),
+    meetup:document.getElementById('panel-meetup'),
+    done:document.getElementById('panel-done'),
+  };
+  const stepEls=document.querySelectorAll('#steps .st');
+
+  function setStep(n){
+    stepEls.forEach(el=>{
+      const s=+el.dataset.step;
+      el.classList.toggle('on',s===n);
+      el.classList.toggle('done',s<n);
+    });
+  }
+  function show(name,step){
+    Object.values(panels).forEach(p=>p.classList.remove('on'));
+    panels[name].classList.add('on');
+    setStep(step);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  // choose
+  document.querySelectorAll('.choice').forEach(btn=>{
+    btn.addEventListener('click',()=>show(btn.dataset.type,2));
+  });
+  document.querySelectorAll('[data-back]').forEach(btn=>{
+    btn.addEventListener('click',()=>show('choose',1));
+  });
+
+  // deep link: apply.html?type=hackathon|meetup
+  const qType=new URLSearchParams(location.search).get('type');
+  if(qType==='hackathon'||qType==='meetup') show(qType,2);
+
+  // validation + submit
+  function validate(form){
+    let ok=true;
+    form.querySelectorAll('.field').forEach(f=>{
+      const input=f.querySelector('input[required],textarea[required]');
+      const radios=f.querySelectorAll('input[type=radio][required],input[type=radio]');
+      let valid=true;
+      if(input){
+        if(input.type==='email') valid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim());
+        else valid=input.value.trim().length>0;
+      }else if(radios.length && f.querySelector('input[type=radio][required]')){
+        valid=[...radios].some(r=>r.checked);
+      }
+      f.classList.toggle('error',!valid);
+      if(!valid) ok=false;
+    });
+    const consent=form.querySelector('input[name=consent]');
+    if(consent && !consent.checked){ok=false;consent.focus();}
+    return ok;
+  }
+
+  async function submitForm(form,type){
+    const btn=form.querySelector('.btn-submit');
+    const btnHtml=btn.innerHTML;
+    btn.disabled=true;btn.textContent='접수 중…';
+    const data=Object.fromEntries(new FormData(form).entries());
+    data.type=type;
+    data.submittedAt=new Date().toISOString();
+    try{
+      const r=await fetch('/api/apply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      const result=await r.json().catch(()=>({}));
+      if(!r.ok||result.ok===false) throw new Error(result.error||'submit failed');
+    }catch(e){
+      btn.disabled=false;btn.innerHTML=btnHtml;
+      alert('접수 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.\n문제가 계속되면 운영진에게 문의해 주세요.');
+      return;
+    }
+    document.getElementById('done-type').textContent=
+      type==='hackathon' ? '해커톤 참가' : '밋업 참가';
+    show('done',3);
+    btn.disabled=false;btn.innerHTML=btnHtml;
+  }
+
+  document.getElementById('form-hackathon').addEventListener('submit',e=>{
+    e.preventDefault();
+    if(validate(e.target)) submitForm(e.target,'hackathon');
+  });
+  document.getElementById('form-meetup').addEventListener('submit',e=>{
+    e.preventDefault();
+    if(validate(e.target)) submitForm(e.target,'meetup');
+  });
+
+  // clear error on input
+  document.querySelectorAll('.field input,.field textarea').forEach(el=>{
+    el.addEventListener('input',()=>el.closest('.field').classList.remove('error'));
+    el.addEventListener('change',()=>el.closest('.field').classList.remove('error'));
+  });
+</script>
+</body>
+</html>

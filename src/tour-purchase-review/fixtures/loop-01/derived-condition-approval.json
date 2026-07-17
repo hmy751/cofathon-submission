@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.1",
+  "approval_id": "derived-condition-approval-loop-01-v1",
+  "recorded_at": "2026-07-17T09:03:00+09:00",
+  "decisions": [
+    {
+      "condition_id": "condition-kawasan-minimum-time",
+      "action": "revise",
+      "revised_statement": "해당 날짜와 옵션에서 가와산 물놀이 가능 시간이 최소 60분이다.",
+      "revised_question_text": "가와산 물놀이에 실제로 쓸 수 있는 시간이 최소 60분인가요?",
+      "reason": "AI가 제안한 90분은 사용자 근거가 없어서 사용자가 수용 가능한 최소 시간인 60분으로 수정했다."
+    }
+  ]
+}

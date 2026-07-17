@@ -1,0 +1,699 @@
+{
+  "conditions": [
+    {
+      "authority": "seller",
+      "condition_id": "condition-child-helper-arrangement",
+      "current_status": "unsatisfied",
+      "initial_status": "needs_seller",
+      "missing_evidence": {
+        "needed_from": "seller",
+        "reason": "보존 상품 발췌는 헬퍼 필요성만 말하고 판매자의 배정 가능 여부와 조건은 닫지 않는다."
+      },
+      "origin": {
+        "kind": "personal_condition",
+        "source_id": "personal-child-helper"
+      },
+      "purchase_critical": true,
+      "scope": {
+        "date": "2026-08-20",
+        "option": "oslob-kawasan-join-tour",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "product_id": "myrealtrip-offer-42884"
+      },
+      "statement": "판매자가 child-1에게 필요한 1:1 헬퍼를 이 옵션에서 배정할 수 있다."
+    },
+    {
+      "authority": "seller",
+      "condition_id": "condition-kawasan-minimum-time",
+      "current_status": "satisfied",
+      "initial_status": "needs_seller",
+      "missing_evidence": {
+        "needed_from": "seller",
+        "reason": "보존 상품 발췌에는 해당 날짜 일정의 실제 가와산 체류 시간이 없다."
+      },
+      "origin": {
+        "derived_operating_condition": {
+          "derivation": "서두르지 않는 물놀이 경험을 답변 가능한 체류 시간 조건으로 바꿨다. 이는 상품 사실을 새로 만든 것이 아니다.",
+          "statement": "가와산 물놀이 가능 시간이 최소 90분이어야 한다."
+        },
+        "kind": "desired_experience",
+        "source_id": "desired-kawasan-time"
+      },
+      "purchase_critical": true,
+      "scope": {
+        "date": "2026-08-20",
+        "option": "oslob-kawasan-join-tour",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "product_id": "myrealtrip-offer-42884"
+      },
+      "statement": "해당 날짜와 옵션에서 가와산 물놀이 가능 시간이 최소 90분이다."
+    },
+    {
+      "authority": "product_snapshot",
+      "condition_id": "condition-not-arrival-day",
+      "current_status": "satisfied",
+      "evidence": [
+        {
+          "reference": "traveler_profile.arrival_date + product_snapshot excerpt",
+          "source_kind": "traveler_input_and_product_snapshot",
+          "statement": "합성 여행자는 2026-08-18 도착하고 투어는 2026-08-20이며, 보존 발췌는 도착 당일 투어를 권하지 않는다."
+        }
+      ],
+      "initial_status": "satisfied",
+      "origin": {
+        "kind": "personal_condition",
+        "source_id": "personal-not-arrival-day"
+      },
+      "purchase_critical": true,
+      "scope": {
+        "date": "2026-08-20",
+        "option": "oslob-kawasan-join-tour",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "product_id": "myrealtrip-offer-42884"
+      },
+      "statement": "투어 날짜가 항공 도착 당일이 아니다."
+    }
+  ],
+  "decision": {
+    "action": "consider_another_product",
+    "conflict_condition_ids": [],
+    "noncritical_condition_ids": [],
+    "reason": "one_or_more_conditions_unsatisfied",
+    "requires_human_confirmation": true,
+    "unresolved_condition_ids": [],
+    "unsatisfied_condition_ids": [
+      "condition-child-helper-arrangement"
+    ]
+  },
+  "desired_experiences": [
+    {
+      "desired_experience_id": "desired-kawasan-time",
+      "non_negotiable_reason": "가와산 체류가 이번 상품을 고르는 핵심 이유이므로 짧은 사진 정차만 가능하면 다른 상품을 검토한다.",
+      "provenance": {
+        "excerpt": "가와산에서 서두르지 않고 물놀이하고 싶고, 짧은 사진 정차뿐이면 다른 상품을 보겠다.",
+        "kind": "controlled_fixture",
+        "source_ref": "loop-01-synthetic-traveler-input"
+      },
+      "statement": "오슬롭 방문 뒤에도 가와산에서 서두르지 않고 물놀이를 경험하고 싶다."
+    }
+  ],
+  "fixture_notice": "통제된 기술 fixture다. 2026-07-10에 로컬로 보존한 상품 발췌와 합성 여행자 조건을 사용하며, 현재 라이브 상품 상태나 실제 사용자·판매자 증거가 아니다.",
+  "history": [
+    {
+      "condition_changes": [],
+      "decision_after": {
+        "action": "hold",
+        "conflict_condition_ids": [],
+        "noncritical_condition_ids": [],
+        "reason": "conflict_or_unresolved_conditions_remain",
+        "requires_human_confirmation": true,
+        "unresolved_condition_ids": [
+          "condition-child-helper-arrangement",
+          "condition-kawasan-minimum-time"
+        ],
+        "unsatisfied_condition_ids": []
+      },
+      "decision_before": null,
+      "event_id": "review_started:loop-01-cebu-oslob-kawasan-synthetic-traveler",
+      "event_type": "review_started",
+      "recorded_at": "2026-07-17T09:00:00+09:00",
+      "revision_after": 0,
+      "revision_before": null
+    },
+    {
+      "condition_changes": [],
+      "decision_after": {
+        "action": "hold",
+        "conflict_condition_ids": [],
+        "noncritical_condition_ids": [],
+        "reason": "conflict_or_unresolved_conditions_remain",
+        "requires_human_confirmation": true,
+        "unresolved_condition_ids": [
+          "condition-child-helper-arrangement",
+          "condition-kawasan-minimum-time"
+        ],
+        "unsatisfied_condition_ids": []
+      },
+      "decision_before": {
+        "action": "hold",
+        "conflict_condition_ids": [],
+        "noncritical_condition_ids": [],
+        "reason": "conflict_or_unresolved_conditions_remain",
+        "requires_human_confirmation": true,
+        "unresolved_condition_ids": [
+          "condition-child-helper-arrangement",
+          "condition-kawasan-minimum-time"
+        ],
+        "unsatisfied_condition_ids": []
+      },
+      "event_id": "questions_approved:approval-host-smoke-incompatible-original-v1",
+      "event_type": "questions_approved",
+      "question_decisions": [
+        {
+          "action": "approve",
+          "question_id": "question-child-helper"
+        },
+        {
+          "action": "approve",
+          "question_id": "question-kawasan-time"
+        }
+      ],
+      "recorded_at": "2026-07-17T09:05:00+09:00",
+      "revision_after": 1,
+      "revision_before": 0
+    },
+    {
+      "claim_audit": [
+        {
+          "accepted": true,
+          "claim_id": "claim-incompatible-helper",
+          "claim_index": 0,
+          "claim_status": "unsatisfied",
+          "condition_id": "condition-child-helper-arrangement",
+          "question_id": "question-child-helper",
+          "rejection_reasons": []
+        },
+        {
+          "accepted": true,
+          "claim_id": "claim-incompatible-kawasan",
+          "claim_index": 1,
+          "claim_status": "satisfied",
+          "condition_id": "condition-kawasan-minimum-time",
+          "question_id": "question-kawasan-time",
+          "rejection_reasons": []
+        }
+      ],
+      "condition_changes": [
+        {
+          "after": "unsatisfied",
+          "before": "needs_seller",
+          "condition_id": "condition-child-helper-arrangement"
+        },
+        {
+          "after": "satisfied",
+          "before": "needs_seller",
+          "condition_id": "condition-kawasan-minimum-time"
+        }
+      ],
+      "decision_after": {
+        "action": "consider_another_product",
+        "conflict_condition_ids": [],
+        "noncritical_condition_ids": [],
+        "reason": "one_or_more_conditions_unsatisfied",
+        "requires_human_confirmation": true,
+        "unresolved_condition_ids": [],
+        "unsatisfied_condition_ids": [
+          "condition-child-helper-arrangement"
+        ]
+      },
+      "decision_before": {
+        "action": "hold",
+        "conflict_condition_ids": [],
+        "noncritical_condition_ids": [],
+        "reason": "conflict_or_unresolved_conditions_remain",
+        "requires_human_confirmation": true,
+        "unresolved_condition_ids": [
+          "condition-child-helper-arrangement",
+          "condition-kawasan-minimum-time"
+        ],
+        "unsatisfied_condition_ids": []
+      },
+      "event_id": "seller_reply_applied:reply-complete-incompatible",
+      "event_type": "seller_reply_applied",
+      "recorded_at": "2026-07-17T10:02:00+09:00",
+      "revision_after": 2,
+      "revision_before": 1
+    }
+  ],
+  "personal_conditions": [
+    {
+      "personal_condition_id": "personal-child-helper",
+      "provenance": {
+        "excerpt": "만 10세 아동과 함께 가며 별도 1:1 헬퍼는 준비하지 못한다.",
+        "kind": "controlled_fixture",
+        "source_ref": "loop-01-synthetic-traveler-input"
+      },
+      "statement": "child-1은 투어 날짜에 만 10세이며 일행이 별도 1:1 헬퍼를 준비하지 못한다."
+    },
+    {
+      "personal_condition_id": "personal-not-arrival-day",
+      "provenance": {
+        "excerpt": "8월 18일 도착하고 투어는 8월 20일에 간다.",
+        "kind": "controlled_fixture",
+        "source_ref": "loop-01-synthetic-traveler-input"
+      },
+      "statement": "투어 날짜는 세부 도착일 이틀 뒤다."
+    }
+  ],
+  "phase": "decision_review",
+  "product_snapshot": {
+    "product_id": "myrealtrip-offer-42884",
+    "provenance": {
+      "is_actual_user_evidence": false,
+      "is_current_live_product_evidence": false,
+      "notice": "기술 경로 검증용 보존 snapshot이며 현재 판매 조건을 재확인한 자료가 아니다.",
+      "source_kind": "locally_preserved_product_excerpt"
+    },
+    "snapshot": {
+      "accessed_at": "2026-07-10",
+      "excerpts": [
+        {
+          "meaning": "아동 동행 구성은 헬퍼 가능 여부에 따라 실행 가능성이 달라진다.",
+          "text": "만 11세 이하 아동은 1:1 헬퍼 동행이 필요하다."
+        },
+        {
+          "meaning": "항공 도착일과 투어 날짜를 함께 확인해야 한다.",
+          "text": "도착 당일 진행되는 투어는 권장하지 않습니다."
+        },
+        {
+          "meaning": "결제와 실제 예약 확정을 같은 상태로 취급할 수 없다.",
+          "text": "예약과 동시에 확정되는 상품이 아니다."
+        }
+      ],
+      "source_reference": "context/sources/myrealtrip/2026-07-10_product-rule-excerpts.md",
+      "source_url": "https://www.myrealtrip.com/offers/42884"
+    },
+    "title": "세부 오슬롭·가와산 투어"
+  },
+  "question_approval": {
+    "approval_id": "approval-host-smoke-incompatible-original-v1",
+    "payload_digest": "54229ad84c4cec755614324e9cb53682bf844143c2cbc93086e0652307dddd94",
+    "raw_approval": {
+      "approval_id": "approval-host-smoke-incompatible-original-v1",
+      "decisions": [
+        {
+          "action": "approve",
+          "question_id": "question-child-helper"
+        },
+        {
+          "action": "approve",
+          "question_id": "question-kawasan-time"
+        }
+      ],
+      "recorded_at": "2026-07-17T09:05:00+09:00",
+      "schema_version": "1.0"
+    },
+    "recorded_at": "2026-07-17T09:05:00+09:00",
+    "status": "completed"
+  },
+  "questions": [
+    {
+      "approval": {
+        "action": "approve",
+        "approved_text": "2026-08-20 이 옵션에 성인 1명과 만 10세 아동 1명이 참여할 때, 필수 1:1 헬퍼를 판매자 측에서 배정할 수 있나요?",
+        "reason": null,
+        "status": "active"
+      },
+      "condition_id": "condition-child-helper-arrangement",
+      "conditional_branches": {
+        "satisfied": {
+          "condition_status": "satisfied",
+          "decision": "reevaluate"
+        },
+        "unresolved": {
+          "condition_status": "needs_seller",
+          "decision": "hold"
+        },
+        "unsatisfied": {
+          "condition_status": "unsatisfied",
+          "decision": "consider_another_product"
+        }
+      },
+      "question_id": "question-child-helper",
+      "scope": {
+        "date": "2026-08-20",
+        "option": "oslob-kawasan-join-tour",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "product_id": "myrealtrip-offer-42884"
+      },
+      "text": "2026-08-20 이 옵션에 성인 1명과 만 10세 아동 1명이 참여할 때, 필수 1:1 헬퍼를 판매자 측에서 배정할 수 있나요?"
+    },
+    {
+      "approval": {
+        "action": "approve",
+        "approved_text": "같은 날짜·인원·옵션에서 가와산 물놀이에 실제로 쓸 수 있는 시간이 최소 90분인가요?",
+        "reason": null,
+        "status": "active"
+      },
+      "condition_id": "condition-kawasan-minimum-time",
+      "conditional_branches": {
+        "satisfied": {
+          "condition_status": "satisfied",
+          "decision": "reevaluate"
+        },
+        "unresolved": {
+          "condition_status": "needs_seller",
+          "decision": "hold"
+        },
+        "unsatisfied": {
+          "condition_status": "unsatisfied",
+          "decision": "consider_another_product"
+        }
+      },
+      "question_id": "question-kawasan-time",
+      "scope": {
+        "date": "2026-08-20",
+        "option": "oslob-kawasan-join-tour",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "product_id": "myrealtrip-offer-42884"
+      },
+      "text": "같은 날짜·인원·옵션에서 가와산 물놀이에 실제로 쓸 수 있는 시간이 최소 90분인가요?"
+    }
+  ],
+  "replies": [
+    {
+      "claim_audit": [
+        {
+          "accepted": true,
+          "claim_id": "claim-incompatible-helper",
+          "claim_index": 0,
+          "claim_status": "unsatisfied",
+          "condition_id": "condition-child-helper-arrangement",
+          "question_id": "question-child-helper",
+          "rejection_reasons": []
+        },
+        {
+          "accepted": true,
+          "claim_id": "claim-incompatible-kawasan",
+          "claim_index": 1,
+          "claim_status": "satisfied",
+          "condition_id": "condition-kawasan-minimum-time",
+          "question_id": "question-kawasan-time",
+          "rejection_reasons": []
+        }
+      ],
+      "payload_digest": "ee8f25c5c5046d4f2757eb32ff09fe32b8c541a53eeac6120501203240daca56",
+      "provenance": {
+        "actual_seller_reply": false,
+        "raw_text": "필수 1:1 헬퍼는 배정할 수 없고 가와산 물놀이 가능 시간은 100분입니다.",
+        "source_ref": "controlled_loop_01_fixture:reply-complete-incompatible"
+      },
+      "raw_reply": {
+        "claims": [
+          {
+            "claim_id": "claim-incompatible-helper",
+            "condition_id": "condition-child-helper-arrangement",
+            "scope": {
+              "date": "2026-08-20",
+              "option": "oslob-kawasan-join-tour",
+              "participant_ids": [
+                "adult-1",
+                "child-1"
+              ],
+              "product_id": "myrealtrip-offer-42884"
+            },
+            "statement": "판매자 측에서는 필수 1:1 헬퍼를 배정할 수 없다.",
+            "status": "unsatisfied"
+          },
+          {
+            "claim_id": "claim-incompatible-kawasan",
+            "condition_id": "condition-kawasan-minimum-time",
+            "scope": {
+              "date": "2026-08-20",
+              "option": "oslob-kawasan-join-tour",
+              "participant_ids": [
+                "adult-1",
+                "child-1"
+              ],
+              "product_id": "myrealtrip-offer-42884"
+            },
+            "statement": "가와산 물놀이 가능 시간은 100분이다.",
+            "status": "satisfied"
+          }
+        ],
+        "fixture_notice": "한 결제 중요 조건을 충족하지 못하는 통제 fixture이며 실제 판매자 답변이 아니다.",
+        "provenance": {
+          "actual_seller_reply": false,
+          "raw_text": "필수 1:1 헬퍼는 배정할 수 없고 가와산 물놀이 가능 시간은 100분입니다.",
+          "source_ref": "controlled_loop_01_fixture:reply-complete-incompatible"
+        },
+        "received_at": "2026-07-17T10:02:00+09:00",
+        "reply_id": "reply-complete-incompatible",
+        "schema_version": "1.0",
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "source_kind": "seller_reply_fixture"
+      },
+      "received_at": "2026-07-17T10:02:00+09:00",
+      "reply_id": "reply-complete-incompatible",
+      "source_kind": "seller_reply_fixture"
+    }
+  ],
+  "review_id": "loop-01-cebu-oslob-kawasan-synthetic-traveler",
+  "review_input": {
+    "conditions": [
+      {
+        "authority": "seller",
+        "condition_id": "condition-child-helper-arrangement",
+        "current_status": "needs_seller",
+        "initial_status": "needs_seller",
+        "missing_evidence": {
+          "needed_from": "seller",
+          "reason": "보존 상품 발췌는 헬퍼 필요성만 말하고 판매자의 배정 가능 여부와 조건은 닫지 않는다."
+        },
+        "origin": {
+          "kind": "personal_condition",
+          "source_id": "personal-child-helper"
+        },
+        "purchase_critical": true,
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "statement": "판매자가 child-1에게 필요한 1:1 헬퍼를 이 옵션에서 배정할 수 있다."
+      },
+      {
+        "authority": "seller",
+        "condition_id": "condition-kawasan-minimum-time",
+        "current_status": "needs_seller",
+        "initial_status": "needs_seller",
+        "missing_evidence": {
+          "needed_from": "seller",
+          "reason": "보존 상품 발췌에는 해당 날짜 일정의 실제 가와산 체류 시간이 없다."
+        },
+        "origin": {
+          "derived_operating_condition": {
+            "derivation": "서두르지 않는 물놀이 경험을 답변 가능한 체류 시간 조건으로 바꿨다. 이는 상품 사실을 새로 만든 것이 아니다.",
+            "statement": "가와산 물놀이 가능 시간이 최소 90분이어야 한다."
+          },
+          "kind": "desired_experience",
+          "source_id": "desired-kawasan-time"
+        },
+        "purchase_critical": true,
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "statement": "해당 날짜와 옵션에서 가와산 물놀이 가능 시간이 최소 90분이다."
+      },
+      {
+        "authority": "product_snapshot",
+        "condition_id": "condition-not-arrival-day",
+        "current_status": "satisfied",
+        "evidence": [
+          {
+            "reference": "traveler_profile.arrival_date + product_snapshot excerpt",
+            "source_kind": "traveler_input_and_product_snapshot",
+            "statement": "합성 여행자는 2026-08-18 도착하고 투어는 2026-08-20이며, 보존 발췌는 도착 당일 투어를 권하지 않는다."
+          }
+        ],
+        "initial_status": "satisfied",
+        "origin": {
+          "kind": "personal_condition",
+          "source_id": "personal-not-arrival-day"
+        },
+        "purchase_critical": true,
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "statement": "투어 날짜가 항공 도착 당일이 아니다."
+      }
+    ],
+    "desired_experiences": [
+      {
+        "desired_experience_id": "desired-kawasan-time",
+        "non_negotiable_reason": "가와산 체류가 이번 상품을 고르는 핵심 이유이므로 짧은 사진 정차만 가능하면 다른 상품을 검토한다.",
+        "provenance": {
+          "excerpt": "가와산에서 서두르지 않고 물놀이하고 싶고, 짧은 사진 정차뿐이면 다른 상품을 보겠다.",
+          "kind": "controlled_fixture",
+          "source_ref": "loop-01-synthetic-traveler-input"
+        },
+        "statement": "오슬롭 방문 뒤에도 가와산에서 서두르지 않고 물놀이를 경험하고 싶다."
+      }
+    ],
+    "fixture_notice": "통제된 기술 fixture다. 2026-07-10에 로컬로 보존한 상품 발췌와 합성 여행자 조건을 사용하며, 현재 라이브 상품 상태나 실제 사용자·판매자 증거가 아니다.",
+    "personal_conditions": [
+      {
+        "personal_condition_id": "personal-child-helper",
+        "provenance": {
+          "excerpt": "만 10세 아동과 함께 가며 별도 1:1 헬퍼는 준비하지 못한다.",
+          "kind": "controlled_fixture",
+          "source_ref": "loop-01-synthetic-traveler-input"
+        },
+        "statement": "child-1은 투어 날짜에 만 10세이며 일행이 별도 1:1 헬퍼를 준비하지 못한다."
+      },
+      {
+        "personal_condition_id": "personal-not-arrival-day",
+        "provenance": {
+          "excerpt": "8월 18일 도착하고 투어는 8월 20일에 간다.",
+          "kind": "controlled_fixture",
+          "source_ref": "loop-01-synthetic-traveler-input"
+        },
+        "statement": "투어 날짜는 세부 도착일 이틀 뒤다."
+      }
+    ],
+    "product_snapshot": {
+      "product_id": "myrealtrip-offer-42884",
+      "provenance": {
+        "is_actual_user_evidence": false,
+        "is_current_live_product_evidence": false,
+        "notice": "기술 경로 검증용 보존 snapshot이며 현재 판매 조건을 재확인한 자료가 아니다.",
+        "source_kind": "locally_preserved_product_excerpt"
+      },
+      "snapshot": {
+        "accessed_at": "2026-07-10",
+        "excerpts": [
+          {
+            "meaning": "아동 동행 구성은 헬퍼 가능 여부에 따라 실행 가능성이 달라진다.",
+            "text": "만 11세 이하 아동은 1:1 헬퍼 동행이 필요하다."
+          },
+          {
+            "meaning": "항공 도착일과 투어 날짜를 함께 확인해야 한다.",
+            "text": "도착 당일 진행되는 투어는 권장하지 않습니다."
+          },
+          {
+            "meaning": "결제와 실제 예약 확정을 같은 상태로 취급할 수 없다.",
+            "text": "예약과 동시에 확정되는 상품이 아니다."
+          }
+        ],
+        "source_reference": "context/sources/myrealtrip/2026-07-10_product-rule-excerpts.md",
+        "source_url": "https://www.myrealtrip.com/offers/42884"
+      },
+      "title": "세부 오슬롭·가와산 투어"
+    },
+    "questions": [
+      {
+        "condition_id": "condition-child-helper-arrangement",
+        "conditional_branches": {
+          "satisfied": {
+            "condition_status": "satisfied",
+            "decision": "reevaluate"
+          },
+          "unresolved": {
+            "condition_status": "needs_seller",
+            "decision": "hold"
+          },
+          "unsatisfied": {
+            "condition_status": "unsatisfied",
+            "decision": "consider_another_product"
+          }
+        },
+        "question_id": "question-child-helper",
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "text": "2026-08-20 이 옵션에 성인 1명과 만 10세 아동 1명이 참여할 때, 필수 1:1 헬퍼를 판매자 측에서 배정할 수 있나요?"
+      },
+      {
+        "condition_id": "condition-kawasan-minimum-time",
+        "conditional_branches": {
+          "satisfied": {
+            "condition_status": "satisfied",
+            "decision": "reevaluate"
+          },
+          "unresolved": {
+            "condition_status": "needs_seller",
+            "decision": "hold"
+          },
+          "unsatisfied": {
+            "condition_status": "unsatisfied",
+            "decision": "consider_another_product"
+          }
+        },
+        "question_id": "question-kawasan-time",
+        "scope": {
+          "date": "2026-08-20",
+          "option": "oslob-kawasan-join-tour",
+          "participant_ids": [
+            "adult-1",
+            "child-1"
+          ],
+          "product_id": "myrealtrip-offer-42884"
+        },
+        "text": "같은 날짜·인원·옵션에서 가와산 물놀이에 실제로 쓸 수 있는 시간이 최소 90분인가요?"
+      }
+    ],
+    "recorded_at": "2026-07-17T09:00:00+09:00",
+    "review_id": "loop-01-cebu-oslob-kawasan-synthetic-traveler",
+    "schema_version": "1.0",
+    "scope": {
+      "date": "2026-08-20",
+      "option": "oslob-kawasan-join-tour",
+      "participant_ids": [
+        "adult-1",
+        "child-1"
+      ],
+      "product_id": "myrealtrip-offer-42884"
+    },
+    "traveler_profile": {
+      "arrival_date": "2026-08-18",
+      "kind": "synthetic_traveler",
+      "notice": "실제 사용자가 아닌 통제된 합성 여행자다."
+    }
+  },
+  "schema_version": "1.0",
+  "scope": {
+    "date": "2026-08-20",
+    "option": "oslob-kawasan-join-tour",
+    "participant_ids": [
+      "adult-1",
+      "child-1"
+    ],
+    "product_id": "myrealtrip-offer-42884"
+  },
+  "state_revision": 2
+}

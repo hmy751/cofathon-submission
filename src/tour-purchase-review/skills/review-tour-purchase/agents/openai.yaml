@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tour Purchase Review"
+  short_description: "실제 날짜 옵션으로 투어 후보를 좁혀 결제 전 확인"
+  default_prompt: "Use $review-tour-purchase to shortlist current tour options for my date and party before I pay."

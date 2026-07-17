@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.1",
+  "approval_id": "approval-loop-01-v1",
+  "recorded_at": "2026-07-17T09:05:00+09:00",
+  "decisions": [
+    {
+      "question_id": "question-child-helper",
+      "action": "approve"
+    },
+    {
+      "question_id": "question-kawasan-time",
+      "action": "revise",
+      "revised_text": "가와산 물놀이 가능 시간이 최소 60분인지 확인해 주세요."
+    }
+  ]
+}

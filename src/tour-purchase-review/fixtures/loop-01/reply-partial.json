@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1",
+  "reply_id": "reply-partial",
+  "source_kind": "seller_reply_fixture",
+  "received_at": "2026-07-17T10:03:00+09:00",
+  "fixture_notice": "일부 조건에만 답하는 통제 fixture이며 실제 판매자 답변이 아니다.",
+  "scope": {
+    "product_id": "myrealtrip-offer-42884",
+    "date": "2026-08-20",
+    "participant_ids": [
+      "adult-1",
+      "child-1"
+    ],
+    "option": "oslob-kawasan-join-tour"
+  },
+  "provenance": {
+    "source_ref": "controlled_loop_01_fixture:reply-partial",
+    "raw_text": "아동 1:1 헬퍼 배정이 가능합니다.",
+    "actual_seller_reply": false
+  },
+  "claims": [
+    {
+      "claim_id": "claim-partial-helper",
+      "condition_id": "condition-child-helper-arrangement",
+      "status": "satisfied",
+      "statement": "아동 1:1 헬퍼 배정이 가능하다.",
+      "scope": {
+        "product_id": "myrealtrip-offer-42884",
+        "date": "2026-08-20",
+        "participant_ids": [
+          "adult-1",
+          "child-1"
+        ],
+        "option": "oslob-kawasan-join-tour"
+      }
+    }
+  ]
+}

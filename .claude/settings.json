@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "ROOT=\"${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}\"; for i in python3 python py; do if command -v \"$i\" >/dev/null 2>&1; then exec \"$i\" \"$ROOT/tools/save_log.py\" --tool claude-code; fi; done"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "ROOT=\"${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}\"; for i in python3 python py; do if command -v \"$i\" >/dev/null 2>&1; then exec \"$i\" \"$ROOT/tools/save_log.py\" --tool claude-code; fi; done"
+          }
+        ]
+      }
+    ]
+  }
+}
